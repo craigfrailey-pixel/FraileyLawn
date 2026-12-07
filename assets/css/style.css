@@ -3577,3 +3577,40 @@ ol {
         min-height: 200px;
     }
 }
+/* =========================
+   Legal pages and SMS consent (added Dec 2026)
+========================= */
+.legal-page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px var(--page-padding, 20px) 64px;
+    color: var(--text-main);
+    line-height: 1.65;
+}
+.legal-page h1 { margin: 0 0 6px; font-size: 2rem; line-height: 1.2; }
+.legal-page h2 { margin: 32px 0 8px; font-size: 1.2rem; color: var(--green-800); }
+.legal-page p, .legal-page li { font-size: 1rem; }
+.legal-page ul { padding-left: 1.2em; }
+.legal-page a { color: var(--green-700); }
+.legal-effective { color: var(--text-muted); margin-bottom: 24px; }
+.copyright a { color: inherit; text-decoration: underline; }
+.copyright a:hover { color: #ffffff; }
+.sms-consent-label {
+    display: flex !important;
+    gap: 10px;
+    align-items: flex-start;
+    font-weight: 400 !important;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+.sms-consent-label input[type="checkbox"] {
+    flex: 0 0 auto;
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    padding: 0;
+    accent-color: var(--green-700);
+}
+.sms-consent-label a { color: var(--green-700); }
